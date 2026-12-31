@@ -1,0 +1,4 @@
+node_modules/
+.gea/
+dist/
+.DS_Store
